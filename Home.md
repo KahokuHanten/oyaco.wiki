@@ -1,3 +1,4 @@
 Welcome to the oyako wiki!
 
-HerokuURL:https://lit-journey-4733.herokuapp.com/
+Heroku URL:https://lit-journey-4733.herokuapp.com/
+Travis CI URL: https://travis-ci.org/KahokuHanten/oyako
