@@ -6,18 +6,18 @@
 
 ２．データ取得
 
-`results.items.each do |item|
-  puts item["title"]
-  puts item["link"]
-end`
+    results.items.each do |item|
+        puts item["title"]
+        puts item["link"]
+    end
 
 
-`#表示時に3件などする場合はeachのように書けば、おそらく上手くいくと思います。`
+3件のみ表示する場合は下記のように書けば、おそらく上手くいくと思います。
 
-`# results.items.first(3).each do |item|`
+`results.items.first(3).each do |item|`
 
+上記でダメな場合は、count変数を作成して3回eachを実行し、3回終了したときにbreakして下さい。
 
-`#上記でダメな場合は、count変数を作成して3回eachを実行し、3回終了したときにbreakして下さい。`
 
 ・リンク
 
