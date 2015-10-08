@@ -7,8 +7,12 @@
 ２．データ取得
 
 `results.items.each do |item|`
+
   `puts item["title"]`
+
+
   `puts item["link"]`
+
 `end`
 
 
