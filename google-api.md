@@ -6,14 +6,10 @@
 
 ２．データ取得
 
-`results.items.each do |item|`
-
-  `puts item["title"]`
-
-
-  `puts item["link"]`
-
-`end`
+`results.items.each do |item|
+  puts item["title"]
+  puts item["link"]
+end`
 
 
 `#表示時に3件などする場合はeachのように書けば、おそらく上手くいくと思います。`
