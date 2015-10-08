@@ -5,18 +5,18 @@
 ``results = GoogleCustomSearchApi.search("検索文字")``
 
 ２．データ取得
+`results.items.each do |item|`
+  `puts item["title"]`
+  `puts item["link"]`
+`end`
+
 
 `#表示時に3件などする場合はeachのように書けば、おそらく上手くいくと思います。`
 
 `# results.items.first(3).each do |item|`
 
+
 `#上記でダメな場合は、count変数を作成して3回eachを実行し、3回終了したときにbreakして下さい。`
-
-
-`results.items.each do |item|`
-  `puts item["title"]`
-  `puts item["link"]`
-`end`
 
 ・リンク
 
