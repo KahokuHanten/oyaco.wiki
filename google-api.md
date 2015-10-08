@@ -21,4 +21,5 @@
 ・リンク
 
 [google 本家サイト](https://developers.google.com/custom-search/json-api/v1/reference/cse/list#response)
+
 [仕様gemについて](https://github.com/wiseleyb/google_custom_search_api)
