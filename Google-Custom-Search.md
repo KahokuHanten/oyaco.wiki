@@ -1,15 +1,30 @@
 ## Google Customer Searchの使い方
 
-１．検索
+### 準備
 
-``results = GoogleCustomSearchApi.search("検索文字")``
+1. API Key, Custom Search Engine IDを取得
 
-２．データ取得
+   参考: http://ryutamaki.hatenablog.com/entry/2014/01/18/171640
 
-    results.items.each do |item|
+2. Custom Search Engineを設定
+
+　　TBD.
+
+3. 環境変数を設定
+
+`GOOGLE_API_KEY=XXXXXXXXXXXXXXXXXXXX`<br>
+`GOOGLE_SEARCH_CX=YYYYYYYYYYYYYYYYYYYY`
+    
+### 検索
+
+    results = GoogleCustomSearchApi.search("検索文字")
+
+### データ取得
+
+     results.items.each do |item|
         puts item["title"]
         puts item["link"]
-    end
+     end
 
 3件のみ表示する場合
 
