@@ -1,6 +1,6 @@
-# 親孝行サービス（仮）
+# OYACO
 - Heroku URL:https://lit-journey-4733.herokuapp.com/
-- Travis CI URL: https://travis-ci.org/KahokuHanten/oyako
+- Travis CI URL: https://travis-ci.org/KahokuHanten/oyaco
 
 ### エレベーターピッチ
 
