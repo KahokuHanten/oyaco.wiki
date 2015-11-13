@@ -5,3 +5,6 @@
 
 #task関連
 * [heroku schedulerの使い方(Rails,sinatra)](http://qiita.com/kyohei8/items/5a7d7db3838728a04140)
+
+#いろいろ
+* [RubyとRailsにおけるTime, Date, DateTime, TimeWithZoneの違い](rails-bestpractices.com)
