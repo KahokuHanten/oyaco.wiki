@@ -2,6 +2,7 @@
 * [Railsドキュメント](http://railsdoc.com/)  
 * [Ruby on Rails チュートリアル](http://railstutorial.jp/chapters/beginning?version=4.2)  
 * [Ruby & Ruby on Rails コミッターの講演動画、スライドあり](http://forkwell.connpass.com/event/20332/)  
+* [デバッグ](http://railsguides.jp/debugging_rails_applications.html)
 
 #task関連
 * [heroku schedulerの使い方(Rails,sinatra)](http://qiita.com/kyohei8/items/5a7d7db3838728a04140)
