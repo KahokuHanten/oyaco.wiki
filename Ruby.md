@@ -12,3 +12,4 @@
 * [RubyとRailsにおけるTime, Date, DateTime, TimeWithZoneの違い](http://qiita.com/jnchito/items/cae89ee43c30f5d6fa2c)
 * [Ruby初心者に絶対オススメのAtomパッケージ『rubocop-auto-correct』。](http://d.hatena.ne.jp/tomoya/20151114/1447534411)
 * [Ruby coding style guide](https://github.com/bbatsov/ruby-style-guide)
+* [Jenkinsで小さなテストを実行してみよう](http://www.buildinsider.net/enterprise/jenkins/02)
